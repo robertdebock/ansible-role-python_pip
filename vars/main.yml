@@ -11,6 +11,10 @@ _python_pip_packages:
       - python3-pip
       - python3-setuptools
       - python3-packaging
+    Archlinux:
+      - python-pip
+      - python-setuptools
+      - python-packaging
     Alpine:
       - py3-pip
       - py3-setuptools
